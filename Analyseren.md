@@ -6,5 +6,5 @@ ik heb de user story #3 gekozen, in mijn read me kan je meer lezen over het user
 `Als ouder wil ik een vragenlijst kunnen invullen, om advies te krijgen over welke product en stappenplan mijn kind kan volgen.`
 
 
-Wat komt me bekend voor? ✅
 
+<img width="155" alt="Mini" src="https://user-images.githubusercontent.com/112861555/231593948-954d5f61-f7e4-41dc-8051-83351ccfd8b7.png">
