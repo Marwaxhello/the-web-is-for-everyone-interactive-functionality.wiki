@@ -9,6 +9,8 @@ Ik heb mijn website samen met de vini-mini team + opdrachtgever getest/gepresent
 
 <img width="659" alt="Screenshot 2023-04-06 at 11 35 05" src="https://user-images.githubusercontent.com/112861555/230337119-ac7b0ea1-57c5-468a-b844-702d85f6cb44.png">
 
+
+
 ## LIGHTHOUSE TEST🔦
 
 Ik heb weer als laatst mijn website zelf nog getest, als eerst heb ik gekeken naar de toegankelijkheid. Op de kleuren na is dit het geval. Het contrast tussen de blauw-groene kleur en de witte achtergrond is net niet goed genoeg (dat gebeurt standaard met vini mini website omdat de kleuren niet veranderen).
