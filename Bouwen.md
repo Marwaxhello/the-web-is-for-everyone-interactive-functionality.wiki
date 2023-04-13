@@ -12,7 +12,8 @@ Deze sprint waren wij bezig met het maken van een formulier en notities posten. 
 
 <img width="950" alt="Screenshot 2023-04-12 at 23 33 55" src="https://user-images.githubusercontent.com/112861555/231590208-94cf3e84-86e8-4bef-8766-a48b244436ea.png">
 
-<img width="950" alt="Screenshot 2023-04-12 at 23 40 14" src="https://user-images.githubusercontent.com/112861555/231592035-f9df9663-f1fd-45a9-a58d-251f4671951c.png">
+<img width="950" alt="Screenshot 2023-04-13 at 07 22 44" src="https://user-images.githubusercontent.com/112861555/231661370-7cedc478-6fb6-4e3a-897d-4a189b6ea580.png">
+g">
 
 <img width="950" alt="Screenshot 2023-04-12 at 23 40 58" src="https://user-images.githubusercontent.com/112861555/231592167-8852928c-286c-4f28-a5d6-5c15d85771bf.png">
 
